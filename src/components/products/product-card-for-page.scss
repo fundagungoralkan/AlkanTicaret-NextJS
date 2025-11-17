@@ -1,0 +1,33 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.event-card {
+  height: 100%;
+  @include transition(transform 0.5s ease-in-out);
+ 
+
+  .img-container {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    @include borderRadius(5px);
+
+    img {
+      object-fit: cover;
+    }
+  }
+  .card-title {
+    margin-top: 20px;
+    color: $color4;
+    font-weight: 600;
+    text-align: center;
+    @include transition(transform 0.5s ease-in-out);
+  }
+ 
+
+  &:hover {
+    img {
+      @include transform(scale(1.1) rotate(2deg));
+    }
+  }
+}

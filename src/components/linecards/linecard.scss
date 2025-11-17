@@ -1,0 +1,21 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.linecards-container {
+  .keen-slider__stage {
+    @include flexbox(row, flex-start, center, $spacing-base);
+    
+    .linecard-item {
+      max-width: 150px;
+      height: 100%;
+      @include transition(all 0.3s ease);
+
+      .card-img-top {
+        max-width: 220px;
+        height: 100%;
+        object-fit: cover;
+        @include borderRadius($border-radius-sm);
+      }
+    }
+  }
+}

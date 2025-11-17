@@ -1,0 +1,264 @@
+{
+  "home": {
+    "dark": "Dark",
+    "light": "Light",
+    "copyright_title": "ALKAN DIŞ TİCARET A.Ş.",
+    "copyright_text": "Copyrights © 2025 All Rights Reserved ",
+    "homepage_highlight_title1": "AFFORDABLE QUALITY SERVICE",
+    "homepage_highlight_text1": "Get faster interaction by requesting quotes for the products and projects you need in the industrial, automotive, and defense manufacturing sectors.",
+    "homepage_highlight_image1": "uygun-fiyata-kaliteli-hizmet.jpg",
+    "homepage_button1": "REQUEST A QUOTE",
+    "homepage_highlight_title2": "ELECTRONIC COMPONENT SUPPLY",
+    "homepage_highlight_text2": "We supply the electronic components you need with high quality and competitive prices, in the shortest time possible, thanks to our strong global network.",
+    "homepage_highlight_image2": "elektronik-malzeme-temini.jpg",
+    "homepage_button2": "REQUEST A QUOTE",
+    "homepage_highlight_title3": "WIDE AND STRONG SUPPLY NETWORK",
+    "homepage_highlight_text3": "We supply the products you need in the shortest time possible through our weekly shipments, with our suppliers and partner companies located across 3 different continents.",
+    "homepage_highlight_image3": "genis-ve-guclu-tedarik-agi.jpg",
+    "homepage_button3": "REQUEST A QUOTE",
+    "homepage_second_part": "Sectors We Serve",
+    "home-page-products-title": "Our Products",
+    "home-page-news-title": "News/Announcements",
+    "homepage_about_title1": "Company",
+    "homepage_about_text1": "Alkan Foreign Trade supplies electronic components and can provide warehouse delivery of products from over 2000 manufacturers operating in the military and industrial fields worldwide to you, our valued sector users.",
+    "homepage_about_title2": "Mission",
+    "homepage_about_text2": "As Alkan Foreign Trade, we always aim for the 'best price and best quality sector' with our innovative and self-improvement-oriented structure. Since the day we were founded, we have been steadily moving towards our goal by keeping customer satisfaction at the forefront.",
+    "homepage_about_title3": "Vision",
+    "homepage_about_text3": "With shipments from global distributors, we ensure the fast delivery of high-quality materials, while with our shipments from the Far East, we import hard-to-find products, discontinued items, and affordable alternatives. Our dynamic and professional team conducts thorough research for the products you need and ensures their delivery to you in the shortest possible time.",
+    "mission_title": "Mission",
+    "vision_title": "Vision",
+    "mission_descr": "At Alkan Foreign Trade, we aim for the best price and highest quality sector with our innovative and self-improvement-oriented structure, always focusing on customer satisfaction.",
+    "vision_descr": "We provide fast delivery of quality materials through our global distributors, and import hard-to-find products or discontinued items from the Far East.",
+    "contact_information": "Contact Us",
+    "contact_image": "contact.jpg",
+
+    "address": "Address",
+    "telephone": "Phone",
+    "email": "Email",
+    "gsm": "GSM",
+    "corporate_title": "CORPORATE",
+    "corporate_text": "Alkan Dış Ticaret A.Ş. provides electronic component supply and is able to deliver products from over 2000 manufacturers operating in the military and industrial sectors to you, our valued sector users, on a depot delivery basis.",
+
+    "sectors": {
+      "military_electronics_title": "Military Electronics",
+      "military_electronics_description": "The military electronics sector is continuously evolving and expanding in parallel with technological advancements. The effectiveness, reliability, and sustainability of modern defense systems depend heavily on the use of high-quality electronic components. Our company provides comprehensive solutions to meet the critical needs of this field by offering durable, high-performance electronic components that comply with military standards. With a product range that quickly adapts to emerging threats and technological innovations, we are proud to contribute to the security and technological independence of our defense industry.",
+      "military_electronics_image": "askeri-elektronik.jpg",
+      "military_electronics_button": "More Info",
+
+      "aviation_title": "Aviation",
+      "aviation_description": "The aviation sector is continuously evolving and experiencing global growth in parallel with the rapid advancement of technology. Electronic solutions that enhance flight safety, performance, and system integration are indispensable elements of this industry. Our company meets all the electronic component needs of the aviation industry with high-tech products that comply with the strict standards of quality and reliability. We offer innovative solutions for commercial, civil, and military aviation applications, contributing to the increased efficiency and operational strength of aircraft. With our ever-expanding product portfolio, we are proud to be at the forefront of technological transformation in the field of aviation.",
+      "aviation_image": "havacilik.jpg",
+      "aviation_button": "More Info",
+
+      "telecommunications_title": "Telecommunications",
+      "telecommunications_description": "The telecommunications network is constantly evolving and expanding in parallel with technological advancements to meet the dynamic demands of the digital age. Electronic components, which form the backbone of communication infrastructure, are vital for uninterrupted data transmission, high bandwidth, and reliable connectivity. Our company provides comprehensive solutions to meet all electronic component needs of the telecommunications industry, covering a wide range from fiber optic systems to 5G infrastructure. With our high-quality product portfolio, we are proud to contribute to the sustainability and efficiency of modern communication networks.",
+      "telecommunications_image": "telekomunikasyon.jpg",
+      "telecommunications_button": "More Info",
+
+      "space_research_title": "Space Research",
+      "space_research_description": "Space exploration is rapidly advancing and expanding in parallel with technological progress, pushing the boundaries of human achievement. From satellite systems to deep space missions, electronic components play a critical role in the success of a wide range of space applications. Our company delivers effective solutions to meet all demands of the space industry with high-performance, highly reliable, and robust electronic components. Designed to withstand the harsh conditions of space, our products proudly contribute to both national and international space programs. With innovative solutions that help shape the future of space technology, we continue to strengthen our position in this dynamic and pioneering field.",
+      "space_research_image": "uzay-calismalari.jpg",
+      "space_research_button": "More Info",
+
+      "transportation_title": "Transportation",
+      "transportation_description": "The transportation sector is continuously evolving and becoming smarter, safer, and more efficient in parallel with the growing demand for global mobility and rapid technological advancement. Electronic components used across various modes of transportation—land, air, sea, and rail—form the backbone of modern infrastructure. Our company provides all the essential electronic components required by the transportation industry, adhering to the highest standards of quality and durability to ensure systems operate safely, reliably, and efficiently. From intelligent transportation solutions to automated control systems, we are proud to contribute to the transformation of transportation technologies through our wide range of advanced products.",
+      "transportation_image": "ulastirma.jpg",
+      "transportation_button": "More Info",
+
+      "sustainable_energy_title": "Sustainable Energy",
+      "sustainable_energy_description": "The sustainable energy sector is rapidly developing and expanding in parallel with growing environmental awareness and the increasing global demand for energy. Efficient and effective use of renewable energy sources such as solar, wind, and hydro power depends on the integration of high-quality and reliable electronic components. Our company meets all electronic component needs for sustainable energy solutions, offering comprehensive support across a wide range—from energy generation and transmission to storage and management systems. With our eco-friendly and innovative product portfolio, we are proud to contribute to the energy industry in building a greener, more sustainable future.",
+      "sustainable_energy_image": "surdurulebilir-enerji.jpg",
+      "sustainable_energy_button": "More Info",
+
+      "industrial_title": "Industrial",
+      "industrial_description": "The industrial transportation sector is becoming increasingly integrated, intelligent, and efficient with the rise of digitalization and automation. From logistics and railway systems to smart traffic management and electric transportation solutions, electronic components play a vital role in ensuring infrastructure safety, continuity, and performance. Our company provides all the essential electronic components required for industrial transportation solutions, delivering durable, long-lasting, and high-performance products that add value to the industry. We take pride in contributing to the digital transformation of the sector by offering cutting-edge solutions for the electronic systems that form the foundation of modern transportation technologies.",
+      "industrial_image": "endustriyel.jpg",
+      "industrial_button": "More Info",
+
+      "medical_title": "Medical",
+      "medical_description": "The medical sector is continuously evolving with the goal of protecting human health and improving quality of life, undergoing a major transformation through digitalization, artificial intelligence, and advanced technologies. The safe and efficient operation of medical devices used in diagnostics, treatment, monitoring, and patient care relies heavily on the integration of high-quality electronic components. Our company provides reliable and precision-focused electronic components specifically designed for medical applications, offering effective solutions to meet all industry needs. By powering the core of healthcare technologies, we are proud to contribute to the advancement of both individual and public health services.",
+      "medical_image": "medikal.jpg",
+      "medical_button": "More Info"
+    }
+  },
+  "company": {
+    "about": "About Us",
+    "solutions": "Solutions",
+    "mission_title": "Mission",
+    "vision_title": "Vision",
+    "locale": "en",
+    "about-img": "about-us.jpg",
+
+    "about_title": "About Us",
+    "solutions_title": "Solutions",
+    "about_desc": "Alkan Dış Ticaret A.Ş specializes in the supply of electronic components and can provide products from over 2000 manufacturers operating in the military and industrial sectors worldwide, delivering them as Warehouse Deliveries to our valued sector clients. We particularly specialize in providing systems that have been discontinued and sourcing spare parts with a team of experts dedicated to this task. With our extensive experience in the sector and our strong global network, we ensure reliable and fast delivery of high-quality components. Our technical team provides comprehensive support throughout the entire procurement process.",
+
+    "solutions_desc": "The main solutions we will offer through our offices in the USA and Germany are as follows: Direct FOB sales, Direct CIF sales, Consolidating materials from different suppliers into a single package, minimizing logistics costs, and offering commission-based sectors. We handle sample requests and custom design work on behalf of your company. Additionally, we provide technical consultation, logistics optimization, and warehousing solutions. Our experienced team assists with customs procedures and documentation to ensure smooth international transactions.",
+
+    "mission_desc": "At Alkan Foreign Trade, we aim for the best price and highest quality sector with our innovative and self-improvement-oriented structure, always focusing on customer satisfaction. We continuously invest in our team's development and adopt the latest industry practices to maintain our competitive edge. Our commitment to excellence drives us to exceed customer expectations in every aspect of our service.",
+
+    "vision_desc": "We provide fast delivery of quality materials through our global distributors, and import hard-to-find products or discontinued items from the Far East. Our vision extends to becoming the leading electronic component supplier in the region by expanding our global network and implementing cutting-edge supply chain solutions. We aim to be recognized as the most reliable and innovative partner in the electronic components industry."
+
+  
+  },
+  "shipments": {
+    "title": "Shipments",
+    "image": "shipments.jpg",
+    "image-for-page": "yuklemeler.png",
+    "desc": "We source our products from strategic regions such as America, Europe, and the Far East. These regions are selected based on their reliable manufacturing capabilities, product variety, and cost-effectiveness. Our global supply chain allows us to offer a wide range of products that meet the highest quality standards and industry certifications. With regular weekly shipments, we quickly and reliably address our customers' supply needs. Our flexible logistics system ensures timely delivery for stock replenishment or bulk orders. Additionally, we manage our operations responsibly with sustainable and eco-friendly sourcing strategies. From electronic components to industrial machinery and consumer goods, we offer a broad product range, ensuring that our customers always have access to high-quality and reliable products.",
+    "shipment_country1": "USA",
+    "shipment_country1_image": "amerika.jpg",
+    "shipment_country2": "Europe",
+    "shipment_country2_image": "avrupa.jpg",
+    "shipment_country3": "Far Eastern",
+    "shipment_country3_image": "uzak-dogu.jpg"
+  },
+  "news": {
+    "title": "News",
+    "description":
+    "Stay updated with the latest news, company announcements, and sector trends. Discover important events and news related to our company and the sector.",
+    "image": "network.jpg",
+    "news_title1": "We Are Here with Our New Structure and Brands",
+    "desc1": "With our expanded team, consisting of experienced professionals in the sector, and the companies we distribute military-standard products from, we are ready to meet all your needs and provide technical support.",
+    "news_title1_image": "haber1.jpg",
+    "news_role1": "CEO",
+    "news_date1": "2023-01-01",
+    "news_button1": "More Info",
+
+    "news_title2": "Our Website Has Been Renewed",
+    "desc2": "To serve you better, we have updated our website. It is now modern, user-friendly, and mobile-responsive. You can follow our latest developments through the website.",
+    "news_title2_image": "web.jpg",
+    "news_role2": "CEO",
+    "news_date2": "2023-01-01",
+    "news_button2": "More Info",
+
+    "news_title3": "We Are Here with Our New Structure and Brandsxx",
+    "desc3": "With our expanded team, consisting of experienced professionals in the sector, and the companies we distribute military-standard products from, we are ready to meet all your needs and provide technical support.",
+    "news_title3_image": "haber1.jpg",
+    "news_role3": "CEO",
+    "news_date3": "2023-01-01",
+    "news_button3": "More Info",
+
+    "news_title4": "Our Website Has Been Renewedxx",
+    "desc4": "To serve you better, we have updated our website. It is now modern, user-friendly, and mobile-responsive. You can follow our latest developments through the website.",
+    "news_title4_image": "web.jpg",
+    "news_role4": "CEO",
+    "news_date4": "2023-01-01",
+    "news_button4": "More Info"
+  },
+  "mainMenu": {
+    "home": "HOME",
+    "corporate": "ABOUT US",
+    "products": "PRODUCTS",
+    "sectors": "SECTORS",
+    "militaryElectronics": "MILITARY ELECTRONICS",
+    "aviationIndustry": "AVIATION INDUSTRY",
+    "telecommunications": "TELECOMMUNICATIONS",
+    "spaceResearch": "SPACE RESEARCH",
+    "transportation": "TRANSPORTATION",
+    "sustainableEnergy": "SUSTAINABLE ENERGY",
+    "industrial": "INDUSTRIAL",
+    "medical": "MEDICAL",
+    "linecard": "LINECARD",
+    "downloads": "SHIPMENTS",
+    "news": "NEWS",
+    "contact": "CONTACT"
+  },
+  "products": {
+    "title": "Products",
+    "image": "products.jpg",
+    "description": "We offer a wide range of products to meet the needs of various sectors. Our product categories include electronic components, connectors, cables, and more. We work with leading manufacturers to provide high-quality products that meet international standards.",
+
+    "active_electronic_components_title": "Active Electronic Components",
+    "active_electronic_components_image": "aktif-elektronik-komponentler.jpg",
+
+    "passive_electronic_components_title": "Passive Electronic Components",
+    "passive_electronic_components_image": "pasif-elektronik-komponentler.jpg",
+
+    "electronic_circuit_elements_title": "Electronic Circuit Elements",
+    "electronic_circuit_elements_image": "elektronik-devre-elemanlari.jpg",
+
+    "connection_elements_title": "Connection Elements",
+    "connection_elements_image": "baglanti-elemanlari.jpg",
+
+    "test_and_measurement_instruments_title": "Test and Measurement Instruments",
+    "test_and_measurement_instruments_image": "test-ve-olcu-aletleri.jpg",
+
+    "sensors_title": "Sensors",
+    "sensors_image": "sensorler.jpg",
+
+    "crystal_and_oscillator_title": "Crystal & Oscillator",
+    "crystal_and_oscillator_image": "kristal-ve-osilator.jpg",
+
+    "optoelectronics_title": "Optoelectronics",
+    "optoelectronics_image": "optoelektronik.jpg",
+
+    "inductors_title": "Inductors",
+    "inductors_image": "induktor.jpg",
+
+    "transformers_title": "Transformers",
+    "transformers_image": "trafolar.jpg",
+
+    "filters_title": "Filters",
+    "filters_image": "filtreler.jpg",
+
+    "fuses_and_circuit_breakers_title": "Fuses and Circuit Breakers",
+    "fuses_and_circuit_breakers_image": "sigorta-ve-kesiciler.jpg",
+
+    "tft_lcd_and_led_displays_title": "TFT, LCD, and LED Displays",
+    "tft_lcd_and_led_displays_image": "tft-lcd-led-ekranlar.jpg",
+
+    "hand_tools_title": "Hand Tools",
+    "hand_tools_image": "elaletleri.jpg",
+
+    "development_kits_title": "Development Kits",
+    "development_kits_image": "gelistirme-kitleri.jpg",
+
+    "pcb_solutions_title": "PCB Solutions",
+    "pcb_solutions_image": "pcb-cozumleri.jpg",
+
+    "wireless_and_iot_solutions_title": "Wireless and IoT Solutions",
+    "wireless_and_iot_solutions_image": "kablosuz-ve-iot-cozumleri.jpg",
+
+    "military_grade_connectors_title": "Military-Grade Connectors",
+    "military_grade_connectors_image": "askeri-tip-konnektorler.jpg",
+
+    "cable_types_title": "Cable Types",
+    "cable_types_image": "kablo-cesitleri.jpg",
+
+    "sleeve_types_title": "Sleeve Types",
+    "sleeve_types_image": "makaron-cesitleri.jpg"
+  },
+  "linecard": {
+    "linecard_title": "Linecard",
+    "linecard_image": "linecard.jpg",
+    "linecard_description": "A Linecard is a document that lists the products and brands offered by distributors or suppliers. This document identifies the manufacturers the distributor represents and the products offered by these manufacturers. The Linecard shows customers what products are available and what brands are represented. It also highlights the distributor's areas of expertise and the services they offer."
+  },
+  "contact": {
+    "contact_title": "Request a Quote",
+    "contact_name": "Name - Surname",
+    "contact_company": "Company Name",
+    "contact_phone": "Phone",
+    "contact_email": "Email",
+    "contact_product_message": "Requested Products",
+    "contact_brand_name": "Preferred Brand",
+    "contact_product_code": "Producer Code",
+    "contact_quantity": "Quantity",
+    "contact_date": "Delivery Date",
+    "contact_price": "Target Price",
+    "contact_send": "Request a Quote",
+    "contact_title2": "Get in Touch",
+    "contact_message": "Message Sent!",
+    "contact_error": "Something Went Wrong!",
+    "contact_name_validation": "Name must be at least 2 characters.",
+    "contact_phone_validation": "Phone number must be 10-15 digits.",
+    "contact_message_validation": "Message must be at least 10 characters.",
+    "required_field": "This field is required."
+  },
+  "error": {
+    "error_title": "Oops,This Page Not Found!",
+    "error_text": "We couldn’t find the page you were looking for.Try again or go to a different page from the menu.",
+    "error_button_text": "Try Again",
+    "image": "error.jpg"
+  }
+}

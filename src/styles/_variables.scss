@@ -1,0 +1,80 @@
+/* ========================= */
+/*       COMMON STYLES       */
+/* ========================= */
+
+/* ==== COLOR PALETTE ===== */
+$color1: #d6e6f2; // back ground color,navigation bar color
+$color2: #a6d6d8; //
+$color3: #0f52ba; // sub-title color
+$color4: #000a26; // footer color, header color, button color
+$color5: #ffffff; //
+$color6: #cc0c0c;
+$color7: #0c0c0c5d; //
+$color1-op-70: rgba($color1, 0.7);
+
+/* Transparan renk varyasyonları */
+$color4-op-70: rgba($color4, 0.7);
+$color4-op-50: rgba($color4, 0.5);
+$color1-op-70: rgba($color1, 0.7);
+$color1-op-30: rgba($color1, 0.3);
+$color2-op-10: rgba($color2, 0.1);
+
+/* ==== FONT FAMILY ===== */
+$font-primary: var(
+  --font-ibmplexsans
+); // Ana font (Montserrat - çok yönlü ve kurumsal)
+$font-secondary: var(--font-ibmplexsans); // Teknik metinler (IBM Plex Sans)
+$font-accent: var(
+  --font-ibmplexsans
+); // Başlıklar ve vurgu alanları (Space Grotesk)
+
+/* ==== VENDOR PREFIXES ===== */
+$vendors: ("", "-webkit-", "-moz-", "-ms-", "-o-");
+
+/* ========================= */
+/*      BOOTSTRAP OVERRIDES  */
+/* ========================= */
+
+/* Font Ailesi */
+$font-family-sans-serif: $font-primary;
+
+/* Bootstrap Renk Değişiklikleri */
+$primary: $color2; //
+$secondary: $color4; //
+
+/* Navbar Renkleri */
+$navbar-light-color: $color3;
+$navbar-light-hover-color: $color2;
+$navbar-light-active-color: $color1;
+$container-max-widths: (
+  sm: 540px,
+  md: 770px,
+  lg: 1010px,
+  xl: 1190px,
+  xxl: 1350px,
+) !default;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-base: 12px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// Colors
+$color-primary: $color3;
+$color-secondary: $color4;
+$color-white:$color5;
+$color-light: $color1;
+$color-dark: $color4;
+$text-color: $color4;
+
+// Border
+$border-radius-sm: 4px;
+$border-radius: 8px;
+$border-radius-lg: 12px;
+
+// Box Shadow
+$box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+

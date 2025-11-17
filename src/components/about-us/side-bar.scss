@@ -1,0 +1,195 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.aboutContainer {
+  @include flexbox(row, flex-start, stretch, 2rem);
+  padding: 20px;
+  min-height: 500px;
+  margin-top: 80px;
+  margin-left: 40px;
+
+  .sidebar {
+    min-width: 250px;
+    background: $color5;
+    padding: 1rem;
+    @include borderRadius(8px);
+    height: fit-content;
+    position: sticky;
+    top: 200px;
+
+    @media (max-width: 768px) {
+      width: 70px;
+      min-width: 70px;
+      background: $color5;
+      padding: 0.5rem 0;
+      position: sticky; 
+      height: auto; 
+      z-index: 1;
+      margin-left: 2rem;
+      overflow-y: auto;
+      @include flexbox(column, flex-start, stretch, 0);
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      &.expanded {
+        width: 250px;
+
+        .sidebar-label {
+          display: block !important;
+        }
+      }
+    }
+
+    .sidebar-item {
+      color: $color4;
+      padding: 1rem 1.5rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+      white-space: nowrap;
+      margin-bottom: 0.75rem;
+    
+      cursor: pointer;
+      position: relative;
+      @include flexbox(row, $ai: center, $jc: flex-start);
+      @include borderRadius(4px);
+      @include transition(all 0.3s ease);
+      @include active-state($bg-color: $color4, $color: $color5);
+
+      @media (max-width: 768px) {
+        padding: 0.8rem;
+        margin-bottom: 0.5rem;
+        min-width: 50px;
+        text-align: center;
+        @include flexbox(column, $ai: center, $jc: center);
+
+        &:hover::after {
+          content: attr(data-tooltip);
+          position: absolute;
+          left: 100%;
+          top: 50%;
+          background: $color4;
+          color: $color5;
+          padding: 0.5rem 1rem;
+          white-space: nowrap;
+          z-index: 100;
+          margin-left: 0.5rem;
+          font-size: 1rem;
+          @include transform(translateY(-50%));
+          @include borderRadius(4px);
+          @include shadow(box, 0 2px 6px rgba(0, 0, 0, 0.15));
+        }
+      }
+
+      &:hover {
+        background: $color5;
+      }
+
+      &.active {
+        background: $color4;
+        color: $color5;
+
+        .sidebar-icon {
+          color: $color5;
+        }
+      }
+
+      .sidebar-icon {
+        @include flexbox(row, center, center, 1rem);
+        @include transition(all 0.3s ease);
+        color: $color4;
+        padding-right: 1rem;
+
+        @media (max-width: 768px) {
+          font-size: 1.6rem;
+          padding-right: 0;
+
+          svg {
+            width: 24px;
+            height: 24px;
+          }
+        }
+
+        svg {
+          width: 20px;
+          height: 20px;
+        }
+      }
+
+      .sidebar-label {
+        @media (max-width: 768px) {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .contentWrapper {
+    flex: 1;
+    padding: 1rem;
+    background: $color1;
+    @include borderRadius(8px);
+
+
+    @media (max-width: 768px) {
+      padding: 1rem;
+    }
+
+    .content-section {
+      animation: fadeIn 0.3s ease;
+
+      h2 {
+        color: $color4;
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid $color4;
+        letter-spacing: 0.5px;
+
+        @media (max-width: 768px) {
+          font-size: 2rem;
+          margin-bottom: 1.5rem;
+        }
+      }
+
+      p {
+        color: $color4;
+        font-family: $font-secondary;
+        line-height: 1.8;
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+        letter-spacing: 0.3px;
+
+        &:first-of-type {
+          font-size: 1.2rem;
+          color: $color4;
+          font-weight: 500;
+        }
+      }
+
+
+    
+    }
+  }
+
+  @media (max-width: 768px) {
+    margin-left: 0;
+    margin-top: 1rem;
+    padding-left: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    @include transform(translateY(10px));
+  }
+  to {
+    opacity: 1;
+    @include transform(translateY(0));
+  }
+}

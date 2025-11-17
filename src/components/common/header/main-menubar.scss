@@ -1,0 +1,72 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.custom-navbar {
+  @include flexbox($ai: center, $jc: space-between, $gap: 1rem);
+
+  background-color: transparent !important;
+  color: $color5 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  padding: 0 5rem !important;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  @include transition(background-color 0.7s ease);
+
+  a.nav-link {
+    color: $color4;
+  }
+
+  &:hover {
+    background: $color1 !important;
+    @include shadow(box-shadow, 0 6px 6px $color7);
+
+    .container-fluid {
+      a.nav-link,
+      svg {
+        color: $color4 !important;
+        font-weight: 700;
+      }
+    }
+  }
+
+  &.scrolled {
+    background-color: $color1 !important;
+    @include shadow(box-shadow, 0 6px 6px rgba($color4, 0.5));
+
+    .container-fluid {
+      a.nav-link,
+      svg {
+        color: $color4 !important;
+      }
+    }
+  }
+
+  .container-fluid {
+    color: $color1 !important;
+    height: 100px;
+    @include transition(all 0.5s ease);
+    font-weight: 700;
+    @include flexbox($ai: center, $jc: space-between, $gap: 1rem);
+    
+    a.navbar-brand {
+      width: 15%;
+      text-align: center;
+      img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+      }
+    }
+  }
+}
+.offcanvas {
+  background-color: $color1 !important;
+
+  .custom-nav-link {
+    color: $color5 !important;
+  }
+}

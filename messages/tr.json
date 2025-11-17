@@ -1,0 +1,266 @@
+{
+  "home": {
+    "dark": "Karanlık",
+    "light": "Aydınlık",
+    "copyright_title": "ALKAN DIŞ TİCARET A.Ş.",
+    "copyright_text": "Copyrights © 2025 Tüm Hakları Saklıdır.",
+    "homepage_highlight_title1": "UYGUN FİYATA KALİTELİ HİZMET",
+    "homepage_highlight_text1": "Endüstri,otomotiv ve askeri üretim sektörüne yönelik ihtiyacınız olan ürün ve projeleriniz hakkında teklif alarak daha hızlı etkileşim sağlayınız.",
+    "homepage_highlight_image1": "uygun-fiyata-kaliteli-hizmet.jpg",
+    "homepage_button1": "TEKLİF İSTE",
+    "homepage_highlight_title2": "ELEKTRONİK MALZEME TEMİNİ",
+    "homepage_highlight_text2": "Ihtiyacınız olan elektronik parçaları güçlü global ağlarımız sayesinde kaliteli ve uygun fiyatlar ile en kısa sürede temin ediyoruz. ",
+    "homepage_highlight_image2": "elektronik-malzeme-temini.jpg",
+    "homepage_button2": "TEKLİF İSTE",
+    "homepage_highlight_title3": "GENİŞ VE GÜÇLÜ TEDARİK AĞI",
+    "homepage_highlight_text3": "3 farklı kıtada bulunan tedarikçi ve partner firmalarımız ile ihtiyacınız olan ürünleri haftalık yapılan yüklemelerimiz ile en kısa sürede temin ediyoruz.",
+    "homepage_highlight_image3": "genis-ve-guclu-tedarik-agi.jpg",
+    "homepage_button3": "TEKLİF İSTE",
+    "homepage_second_part": "Hizmet Verdiğimiz Sektörler",
+    "home-page-products-title": "Ürünlerimiz",
+    "home-page-news-title": "Haberler/Duyurular",
+    "homepage_about_title1": "Kurumsal",
+    "homepage_about_text1": "Alkan Dış Ticaret A.Ş elektronik komponent temini yapmakta olup, dünyada askeri ve endüstriyel alanda faaliyet gösteren 2000 in üzerindeki üretici firmanın ürünlerini siz değerli sektör kullanıcılarına depo teslim temin edebilmektedir.",
+    "homepage_about_title2": "Misyon",
+    "homepage_about_text2": "Alkan Dış Ticaret olarak; yenilikçi ve kendini geliştirme odaklı yapımızla, her zaman  en iyi fiyat ve en kaliteli hizmeti hedef bilmekte, kuruluşumuzdan itibaren müşteri memnuniyetini ön planda tutarak hedefimize adım adım yaklaşmaktayız.",
+    "homepage_about_title3": "Vizyon",
+    "homepage_about_text3": "Global distribütörlerden yaptığımız yüklemeler ile kaliteli malzemelerin hızlı teslimini sağlarken, Uzak Doğu yüklemelerimiz ile zor bulunan, üretimi durmuş ürünler ve uygun fiyatlı alternatiflerinin ithalatını gerçekleştiriyoruz. Dinamik ve profesyonel ekibimiz ihtiyacınız olan ürünler için detaylı araştırma yaparak, bu ürünlerin size en kısa sürede teminini gerçekleştirmektedir.",
+    "mission_title": "Misyon",
+    "vision_title": "Vizyon",
+    "mission_descr": "Alkan Dış Ticaret olarak; yenilikçi ve kendini geliştirme odaklı yapımızla, her zaman en iyi fiyat ve en kaliteli hizmeti hedef bilmekte, kuruluşumuzdan itibaren müşteri memnuniyetini ön planda tutarak hedefimize adım adım             yaklaşmaktayız.",
+    "vision_descr": "Global distribütörlerden yaptığımız yüklemeler ile kaliteli malzemelerin hızlı teslimini sağlarken, Uzak Doğu     yüklemelerimiz ile zor bulunan, üretimi durmuş ürünler ve uygun fiyatlı alternatiflerinin ithalatını gerçekleştiriyoruz. Dinamik ve profesyonel ekibimiz ihtiyacınız olan ürünler için detaylı araştırma yaparak, bu ürünlerin size en kısa sürede teminini gerçekleştirmektedir.",
+    "contact_information": "İletişim",
+    "contact_image": "contact.jpg",
+    "address": "Adres",
+    "telephone": "Telefon",
+    "email": "E-posta",
+    "gsm": "GSM",
+    "corporate_title": "KURUMSAL",
+    "corporate_text": " Alkan Dış Ticaret A.Ş elektronik komponent temini yapmakta olup, dünyada askeri ve endüstriyel alanda faaliyet gösteren 2000'in üzerindeki üretici firmanın ürünlerini siz değerli sektör kullanıcılarına depo teslim temin edebilmektedir.",
+
+    "sectors": {
+      "military_electronics_title": "Askeri Elektronik",
+      "military_electronics_description": "Askeri elektronik sektörü, teknolojik ilerlemelerle birlikte sürekli gelişmekte ve kapsamını her geçen gün genişletmektedir. Modern savunma sistemlerinin etkinliği, güvenilirliği ve sürdürülebilirliği, yüksek kaliteli elektronik bileşenlerin kullanımına bağlıdır. Firmamız, bu kritik alandaki ihtiyaçları karşılamak üzere, askeri standartlara uygun, dayanıklı ve yüksek performanslı elektronik komponentleriyle sektöre kapsamlı çözümler sunmaktadır. Gelişen tehdit algılarına ve teknolojik yeniliklere hızlıca adapte olan ürün yelpazemizle, savunma sanayimizin güvenliğine ve teknolojik bağımsızlığına katkı sağlamaktan gurur duyuyoruz.",
+      "military_electronics_image": "askeri-elektronik.jpg",
+      "military_electronics_button": "Detaylı Bilgi",
+
+      "aviation_title": "Havacılık",
+      "aviation_description": "Havacılık sektörü, teknolojinin baş döndürücü hızla ilerlemesiyle birlikte sürekli gelişmekte ve küresel ölçekte büyüme göstermektedir. Uçuş güvenliğini, performansı ve sistem entegrasyonunu en üst düzeye çıkaran elektronik çözümler, bu alanın vazgeçilmez unsurlarındandır. Firmamız, havacılık endüstrisinin yüksek kalite ve güvenilirlik standartlarına uygun, ileri teknoloji elektronik komponentleriyle sektördeki tüm ihtiyaçları karşılamaktadır. Ticari, sivil ve askeri havacılık uygulamaları için sunduğumuz yenilikçi çözümlerle, hava araçlarının verimliliğini ve operasyonel gücünü artırmaya katkı sağlıyoruz. Sürekli gelişen ürün portföyümüzle, havacılık alanındaki teknolojik dönüşüme öncülük etmekten gurur duyuyoruz.",
+      "aviation_image": "havacilik.jpg",
+      "aviation_button": "Detaylı Bilgi",
+
+      "telecommunications_title": "Telekomünikasyon",
+      "telecommunications_description": "Telekomünikasyon ağı, dijital çağın dinamik ihtiyaçlarına yanıt verebilmek adına her geçen gün gelişmekte ve teknolojik ilerlemelerle birlikte kapsamını genişletmektedir. İletişim altyapısının omurgasını oluşturan elektronik komponentler, kesintisiz veri iletimi, yüksek bant genişliği ve güvenilir bağlantılar için hayati öneme sahiptir. Firmamız, telekomünikasyon sektörünün tüm elektronik bileşen ihtiyaçlarını karşılayarak; fiber optik sistemlerden 5G altyapısına kadar geniş bir yelpazede çözümler sunmaktadır. Yüksek kalite standartlarına sahip ürün portföyümüzle, iletişim altyapılarının sürdürülebilirliğine ve verimliliğine katkı sağlamaktan gurur duyuyoruz.",
+      "telecommunications_image": "telekomunikasyon.jpg",
+      "telecommunications_button": "Detaylı Bilgi",
+
+      "space_research_title": "Uzay Çalışmaları",
+      "space_research_description": "Uzay çalışmaları, insanlığın sınırlarını zorlayan bir alan olarak her geçen gün büyük bir ivme kazanmakta ve teknolojik gelişmelerle birlikte hızlı bir şekilde genişlemektedir. Uydu sistemlerinden derin uzay görevlerine kadar birçok kritik uygulamada kullanılan elektronik komponentler, bu alandaki başarının temel taşlarını oluşturur. Firmamız, uzay endüstrisinin ihtiyaç duyduğu yüksek dayanıklılığa, güvenilirliğe ve performansa sahip elektronik bileşenleriyle tüm taleplere etkin çözümler sunmaktadır. Zorlu uzay koşullarına uygun olarak tasarlanan ürünlerimizle, hem ulusal hem de uluslararası uzay projelerine katkı sağlamaktan gurur duyuyoruz. Geleceğin uzay teknolojilerine yön veren çözümlerimizle sektördeki yerimizi her geçen gün daha da güçlendiriyoruz.",
+      "space_research_image": "uzay-calismalari.jpg",
+      "space_research_button": "Detaylı Bilgi",
+
+      "transportation_title": "Ulaştırma",
+      "transportation_description": "Ulaştırma sektörü, küresel mobiliteye olan ihtiyaçla birlikte sürekli gelişmekte ve teknolojinin ilerlemesiyle beraber daha akıllı, daha güvenli ve daha verimli hale gelmektedir. Kara, hava, deniz ve demiryolu taşımacılığı gibi farklı alanlarda kullanılan elektronik komponentler, modern ulaştırma altyapılarının temelini oluşturmaktadır. Firmamız, ulaştırma sektörünün gereksinim duyduğu tüm elektronik bileşenleri, yüksek kalite ve dayanıklılık standartlarıyla sunarak, sistemlerin güvenli, kesintisiz ve verimli çalışmasını desteklemektedir. Akıllı ulaşım çözümlerinden otomatik kontrol sistemlerine kadar geniş bir uygulama yelpazesinde sunduğumuz ürünlerle, ulaşım teknolojilerinin dönüşümüne katkı sağlamaktan gurur duyuyoruz.",
+      "transportation_image": "ulastirma.jpg",
+      "transportation_button": "Detaylı Bilgi",
+
+      "sustainable_energy_title": "Sürdürülebilir Enerji",
+      "sustainable_energy_description": "Sürdürülebilir enerji sektörü, çevresel farkındalığın artması ve enerjiye olan talebin sürekli yükselmesiyle birlikte her geçen gün gelişmekte ve teknolojik ilerlemelere paralel olarak büyümesini sürdürmektedir. Güneş, rüzgar, hidroelektrik ve diğer yenilenebilir enerji kaynaklarının etkin ve verimli bir şekilde kullanılabilmesi, yüksek kaliteli ve güvenilir elektronik komponentlerle mümkün olmaktadır. Firmamız, sürdürülebilir enerji çözümlerine yönelik tüm elektronik bileşen ihtiyaçlarını karşılayarak; enerji üretiminden iletimine, depolamadan yönetim sistemlerine kadar geniş bir yelpazede destek sunmaktadır. Çevre dostu ve yenilikçi ürün portföyümüzle, daha yeşil bir gelecek inşa etme yolunda enerji sektörüne katkı sağlamaktan gurur duyuyoruz.",
+      "sustainable_energy_image": "surdurulebilir-enerji.jpg",
+      "sustainable_energy_button": "Detaylı Bilgi",
+
+      "industrial_title": "Endüstriyel",
+      "industrial_description": "Endüstriyel ulaştırma sektörü, dijitalleşme ve otomasyonun etkisiyle her geçen gün daha entegre, akıllı ve verimli bir yapıya kavuşmaktadır. Lojistikten raylı sistemlere, akıllı trafik yönetiminden elektrikli taşıma çözümlerine kadar pek çok alanda kullanılan elektronik komponentler, altyapının güvenliği, sürekliliği ve performansı açısından kritik rol oynamaktadır. Firmamız, endüstriyel ulaştırma çözümlerine yönelik tüm elektronik bileşen ihtiyaçlarını karşılayarak; dayanıklı, uzun ömürlü ve yüksek performanslı ürünleriyle sektöre değer katmaktadır. Modern ulaştırma teknolojilerinin temelini oluşturan elektronik sistemler için sunduğumuz çözümlerle, sektörün dijital dönüşümüne katkı sağlamaktan gurur duyuyoruz.",
+      "industrial_image": "endustriyel.jpg",
+      "industrial_button": "Detaylı Bilgi",
+
+      "medical_title": "Medikal",
+      "medical_description": "Medikal sektörü, insan sağlığını koruma ve yaşam kalitesini artırma hedefiyle sürekli gelişmekte; dijitalleşme, yapay zekâ ve ileri teknolojiyle birlikte dönüşüm geçirmektedir. Tanı, tedavi, izleme ve hasta bakım süreçlerinde kullanılan tıbbi cihazların güvenli ve verimli çalışabilmesi, yüksek kaliteli elektronik komponentlerin entegrasyonuyla mümkündür. Firmamız, medikal uygulamalara özel olarak geliştirilmiş, güvenilirlik ve hassasiyet odaklı elektronik bileşenleriyle sektördeki tüm ihtiyaçlara etkin çözümler sunmaktadır. Sağlık teknolojilerinin kalbinde yer alan bu bileşenlerle, hem bireysel hem de toplumsal sağlık hizmetlerinin gelişimine katkı sağlamaktan gurur duyuyoruz.",
+      "medical_image": "medikal.jpg",
+      "medical_button": "Detaylı Bilgi"
+    }
+  },
+  "company": {
+    "about": "Hakkımızda",
+    "solutions": "Çözümler",
+  
+    "mission_title": "Misyon",
+    "vision_title": "Vizyon",
+    "locale": "tr",
+    "about-img": "about-us.jpg",
+
+    "about_title": "Hakkımızda",
+    "solutions_title": "Çözümler",
+    "about_desc": "Alkan Dış Ticaret A.Ş. elektronik komponent tedariği konusunda uzmanlaşmış olup, dünya çapında askeri ve endüstriyel sektörlerde faaliyet gösteren 2000'den fazla üreticinin ürünlerini temin edebilmekte ve siz değerli sektör müşterilerimize Depo Teslimatı olarak ulaştırabilmektedir. Özellikle üretimden kalkmış sistemlerin tedariki ve yedek parça temini konusunda uzman ekibimiz ile hizmet vermekteyiz. Sektördeki geniş deneyimimiz ve güçlü küresel ağımız sayesinde yüksek kaliteli bileşenlerin güvenilir ve hızlı bir şekilde teslim edilmesini sağlıyoruz. Teknik ekibimiz tüm tedarik süreci boyunca kapsamlı destek sağlamaktadır.",
+
+    "solutions_desc": "ABD ve Almanya'daki ofislerimiz aracılığıyla sunacağımız başlıca çözümler aşağıdaki gibidir: Doğrudan FOB satış, Doğrudan CIF satış, Farklı tedarikçilerden gelen malzemeleri tek bir pakette konsolide ederek lojistik maliyetlerini minimize etmek ve komisyon bazlı sektörler sunmak. Şirketiniz adına numune taleplerini ve özel tasarım çalışmalarını yürütüyoruz. Ayrıca, teknik danışmanlık, lojistik optimizasyon ve depolama çözümleri sunuyoruz. Deneyimli ekibimiz, sorunsuz uluslararası işlemler sağlamak için gümrük prosedürleri ve dokümantasyon konusunda yardımcı olur.",
+
+    "mission_desc": "Alkan Dış Ticaret olarak her zaman müşteri memnuniyetine odaklanan, yenilikçi ve kendini geliştirmeye odaklı yapımızla sektörde en iyi fiyat ve en yüksek kaliteyi hedefliyoruz. Rekabet gücümüzü korumak için ekibimizin gelişimine sürekli yatırım yapıyor ve en son endüstri uygulamalarını benimsiyoruz. Mükemmelliğe olan bağlılığımız, bizi hizmetimizin her alanında müşteri beklentilerini aşmaya yönlendiriyor.",
+    "vision_desc": "Küresel distribütörlerimiz aracılığıyla kaliteli malzemelerin hızlı teslimatını sağlıyor ve bulunması zor ürünleri veya üretimi durdurulmuş ürünleri Uzak Doğu'dan ithal ediyoruz. Vizyonumuz, küresel ağımızı genişleterek ve en yeni tedarik zinciri çözümlerini uygulayarak bölgenin lider elektronik bileşen tedarikçisi olmaktır. Elektronik bileşenler sektöründe en güvenilir ve yenilikçi ortak olarak tanınmayı hedefliyoruz."
+
+ 
+  },
+
+  "shipments": {
+    "title": "Yüklemeler",
+    "image": "shipments.jpg",
+    "image-for-page": "yuklemeler.png",
+    "desc": "Ürünlerimizi Amerika, Avrupa ve Uzak Doğu gibi stratejik bölgelerden temin ediyoruz. Bu bölgeler, güvenilir üretim kapasitesi, ürün çeşitliliği ve maliyet etkinliği ile seçilmiştir. Küresel tedarik zincirimiz, en yüksek kalite standartlarına ve endüstri sertifikalarına uygun geniş bir ürün yelpazesi sunmamızı sağlar. Düzenli haftalık sevkiyatlarla, müşterilerimizin tedarik ihtiyaçlarını hızlı ve güvenilir bir şekilde karşılıyoruz. Esnek lojistik sistemimiz, stok yenileme veya toplu siparişlerde zamanında teslimat sağlar. Ayrıca, sürdürülebilir ve çevre dostu tedarik stratejileriyle operasyonlarımızı sorumlu bir şekilde yönetiyoruz. Elektronik bileşenlerden endüstriyel makineler ve tüketici ürünlerine kadar geniş bir ürün yelpazesi sunuyoruz, bu sayede müşterilerimiz her zaman yüksek kaliteli ve güvenilir ürünlere ulaşabilir.",
+
+    "shipment_country1": "Amerika",
+    "shipment_country1_image": "amerika.jpg",
+    "shipment_country2": "Avrupa",
+    "shipment_country2_image": "avrupa.jpg",
+    "shipment_country3": "Uzakdoğu",
+    "shipment_country3_image": "uzak-dogu.jpg"
+  },
+  "news": {
+    "title": "Haberler",
+    "description": "Haberlerimiz hakkında en son güncellemeleri takip edin.",
+    "image": "network.jpg",
+    "news_title1": "Yeni Yapımız ve Markalarımızla Yanınızdayız",
+    "desc1": "Sektörde tanınan tecrübeli arkadaşlarla genişleyen ekibimiz ile distribütörlüğünü yaptığımız askeri standartlara uygun ürünler sağlayan firmalarımızla tüm ihtiyaçlarınızı karşılamak ve teknik destek sağlamak için yanınızdayız.",
+    "news_role1": "Yeni yapımız ve markalarımızla Yanınızdayız",
+    "news_title1_image": "haber1.jpg",
+    "news_date1": "13.11.2017",
+    "news_button1": "Daha Fazla",
+
+    "news_title2": "Web Sitemiz Yenilendi",
+    "desc2": "Sizlere daha iyi hizmet verebilmek için web sitemizi yeniledik.Modern, kullanışlı ve mobil uyumlu internet sitemiz üzerinden bizimle ilgili gelişmeleri takip edebilirsiniz.",
+    "news_role2": "Web Sitemiz Yenilendi",
+    "news_title2_image": "web.jpg",
+    "news_date2": "24.07.2021",
+    "news_button2": "Daha Fazla",
+
+    "news_title3": "Yeni Yapımız ve Markalarımızla Yanınızdayızx",
+    "desc3": "Sektörde tanınan tecrübeli arkadaşlarla genişleyen ekibimiz ile distribütörlüğünü yaptığımız askeri standartlara uygun ürünler safegayn ediyoruz.",
+    "news_role3": "Yeni yapımız ve markalarımızla Yanınızdayız",
+    "news_title3_image": "haber1.jpg",
+    "news_date3": "13.11.2017",
+    "news_button3": "Daha Fazla",
+
+    "news_title4": "Yeni Yapımız ve Markalarımızla Yanınızdayızx",
+    "desc4": "Sektörde tanınan tecrübeli arkadaşlarla genişleyen ekibimiz ile distribütörlüğünü yaptığımız askeri standartlara uygun ürünler safegayn ediyoruz.", 
+    "news_role4": "Yeni yapımız ve markalarımızla Yanınızdayız",
+    "news_title4_image": "haber1.jpg",
+    "news_date4": "13.11.2017",
+    "news_button4": "Daha Fazla"
+  },
+
+  "mainMenu": {
+    "home": "ANASAYFA",
+    "corporate": "HAKKIMIZDA",
+    "products": "ÜRÜNLER",
+    "sectors": "SEKTÖRLER",
+    "militaryElectronics": "ASKERİ ELEKTRONİK",
+    "aviationIndustry": "HAVACILIK SANAYİ",
+    "telecommunications": "TELEKOMMÜNİKASYON",
+    "spaceResearch": "UZAY ÇALIŞMALARI",
+    "transportation": "ULAŞTIRMA",
+    "sustainableEnergy": "SÜRDÜRÜLEBİLİR ENERJİ",
+    "industrial": "ENDÜSTRİYEL",
+    "medical": "MEDİKAL",
+    "linecard": "LİNECARD",
+    "downloads": "YÜKLEMELER",
+    "news": "HABERLER",
+    "contact": "İLETİŞİM"
+  },
+  "products": {
+    "title": "Ürünler",
+    "image": "products.jpg",
+    "description":"Çeşitli sektörlerin ihtiyaçlarını karşılamak üzere geniş bir ürün yelpazesi sunuyoruz. Ürün kategorilerimiz arasında elektronik bileşenler, konnektörler, kablolar ve daha fazlası yer almaktadır. Uluslararası standartlara uygun, yüksek kaliteli ürünler sağlamak için önde gelen üreticilerle çalışıyoruz.",
+
+    "active_electronic_components_title": "Aktif Elektronik Komponentler",
+    "active_electronic_components_image": "aktif-elektronik-komponentler.jpg",
+
+    "passive_electronic_components_title": "Pasif Elektronik Komponentler",
+    "passive_electronic_components_image": "pasif-elektronik-komponentler.jpg",
+
+    "electronic_circuit_elements_title": "Elektronik Devre Elemanları",
+    "electronic_circuit_elements_image": "elektronik-devre-elemanlari.jpg",
+
+    "connection_elements_title": "Bağlantı Elemanları",
+    "connection_elements_image": "baglanti-elemanlari.jpg",
+
+    "test_and_measurement_instruments_title": "Test ve Ölçü Aletleri",
+    "test_and_measurement_instruments_image": "test-ve-olcu-aletleri.jpg",
+
+    "sensors_title": "Sensörler",
+    "sensors_image": "sensorler.jpg",
+
+    "crystal_and_oscillator_title": "Kristal & Osilatör",
+    "crystal_and_oscillator_image": "kristal-ve-osilator.jpg",
+
+    "optoelectronics_title": "Optoelektronik",
+    "optoelectronics_image": "optoelektronik.jpg",
+
+    "inductors_title": "İndüktörler",
+    "inductors_image": "induktor.jpeg",
+
+    "transformers_title": "Trafolar",
+    "transformers_image": "trafolar.jpg",
+
+    "filters_title": "Filtreler",
+    "filters_image": "filtreler.jpg",
+
+    "fuses_and_circuit_breakers_title": "Sigorta ve Kesiciler",
+    "fuses_and_circuit_breakers_image": "sigorta-ve-kesiciler.jpg",
+
+    "tft_lcd_and_led_displays_title": "TFT, LCD ve LED Ekranlar",
+    "tft_lcd_and_led_displays_image": "tft-lcd-led-ekranlar.jpg",
+
+    "hand_tools_title": "El Aletleri",
+    "hand_tools_image": "elaletleri.jpg",
+
+    "development_kits_title": "Geliştirme Kitleri",
+    "development_kits_image": "gelistirme-kitleri.jpg",
+
+    "pcb_solutions_title": "PCB Çözümleri",
+    "pcb_solutions_image": "pcb-cozumleri.jpg",
+
+    "wireless_and_iot_solutions_title": "Kablosuz ve IoT Çözümleri",
+    "wireless_and_iot_solutions_image": "kablosuz-ve-iot-cozumleri.jpg",
+
+    "military_grade_connectors_title": "Askeri Tip Konnektörler",
+    "military_grade_connectors_image": "askeri-tip-konnektorler.jpg",
+
+    "cable_types_title": "Kablo Çeşitleri",
+    "cable_types_image": "kablo-cesitleri.jpg",
+
+    "sleeve_types_title": "Makaron Çeşitleri",
+    "sleeve_types_image": "makaron-cesitleri.jpg"
+  },
+  "linecard": {
+    "linecard_title": "Linecard",
+    "linecard_image": "linecard.jpg",
+    "linecard_description": "Linecard, distribütörlerin veya tedarikçilerin sunduğu ürünlerin ve markaların listesini içeren bir belgedir. Bu belge, distribütörün temsil ettiği üreticileri ve bu üreticilerin sunduğu ürünleri tanıtır. Linecard, müşterilere hangi ürünlerin mevcut olduğunu ve hangi markaların temsil edildiğini gösterir. Ayrıca, distribütörün uzmanlık alanlarını ve sunduğu hizmetleri de vurgular."
+  },
+  "contact": {
+    "contact_title": "Teklif İste",
+    "contact_name": "Ad - Soyad",
+    "contact_company": "Firma Adı",
+    "contact_phone": "Telefon",
+    "contact_email": "E-posta",
+    "contact_product_message": "Talep Ettiğiniz Ürünler",
+    "contact_brand_name": "Marka Tercihi",
+    "contact_product_code": "Üretici Kodu",
+    "contact_quantity": "Adet",
+    "contact_date": "Teslim Tarihi",
+    "contact_price": "Hedef Fiyatı",
+    "contact_send": "Teklif İste",
+    "contact_title2": "İletişime Geçin",
+    "contact_message": "Mesaj Gönderildi!",
+    "contact_error": "Bir Hata Oluştu!",
+    "required_field": "Bu alan zorunludur.",
+    "contact_phone_validation": "Lütfen geçerli bir telefon numarası giriniz.",
+    "contact_name_validation": "Ad ve Soyad en az 2 karakter olmalıdır.",
+    "contact_message_validation": "Mesaj en az 10 karakter olmalıdır.",
+    "contact_company_validation": "Firma adı en az 2 karakter olmalıdır."
+  },
+  "error": {
+    "error_title": "Aradığınız Sayfa Bulunamadı",
+    "error_text": "Aradığīnız sayfaya ulaşılamadı,lũtfen tekrar deneyiniz veya menüden istenilen sayfaya gidiniz. ",
+    "error_button_text": "Tekrar Deneyiniz",
+    "image": "error.jpg"
+  }
+}

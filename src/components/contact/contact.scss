@@ -1,0 +1,24 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.contact {
+  padding: 0;
+  
+  .container {
+    @include shadow(box, 0 5px 10px $color4-op-70);
+    @include transform(translateY($spacing-xl));
+    @include borderRadius($border-radius-sm);
+    background: $color5;
+    margin-top: -$spacing-xl;
+
+    > .row {
+      > [class^="col"] {
+        padding: $spacing-xl;
+      }
+    }
+
+    h2 {
+      margin-bottom: $spacing-lg;
+    }
+  }
+}

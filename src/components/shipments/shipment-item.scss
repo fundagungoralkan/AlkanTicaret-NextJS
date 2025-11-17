@@ -1,0 +1,22 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.shipment-item {
+    position: relative;
+    max-width: fit-content;
+    height: 100%;
+    overflow: hidden;
+    @include borderRadius(10px);
+   
+    img {
+      object-fit: cover;
+      @include transition(transform .7s ease);
+    }
+    
+  &:hover {
+    img {
+      @include transform(scale(1.1) rotate(0deg));
+    }
+  }
+
+}

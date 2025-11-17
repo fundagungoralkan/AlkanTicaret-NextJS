@@ -1,0 +1,239 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+// Base dropdown styling
+.dropdown-menu {
+  @include borderRadius(0);
+  background-color: $color1;
+  border: none;
+  @include transition(all 0.5s ease-in-out);
+  display: none;
+
+  .dropdown-item {
+    color: $color4 !important;
+    font-weight: 600 !important;
+    padding: 1rem 0.5rem !important;
+    background: transparent !important;
+    text-align: left !important;
+    position: relative;
+    
+    &:hover,
+    &:focus {
+      color: $color4 !important;
+      background: transparent !important;
+    }
+    
+    &.active {
+      color: $color3 !important;
+    }
+
+    // Desktop-only effects
+    @media (min-width: 992px) {
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 55%;
+        height: 3px;
+        background-color: $color4;
+        transform-origin: left;
+        @include transform(scaleX(0));
+        @include transition(transform 0.5s ease-in-out);
+      }
+
+      &:hover::after {
+        @include transform(scaleX(1));
+      }
+    }
+  }
+
+  &.show {
+    display: block !important;
+  }
+}
+
+// Dropdown wrapper styling
+.dropdown-wrapper {
+  position: static !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: $color4 !important;
+
+  .dropdown-toggle {
+    color: $color4 !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    text-decoration: none;
+    padding: 2rem;
+    text-align: left;
+    margin: 0;
+    border: none;
+    background: none;
+    position: relative;
+    
+    &:hover,
+    &:focus {
+      color: $color4 !important;
+      background: transparent !important;
+    }
+
+    // Desktop-only effects
+    @media (min-width: 992px) {
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 3px;
+        background-color: $color4;
+        transform-origin: left;
+        @include transform(scaleX(0));
+        @include transition(transform 0.7s ease-in-out);
+      }
+
+      &:hover::after {
+        @include transform(scaleX(1));
+      }
+    }
+  }
+}
+
+// Mobile dropdown arrow styling
+.dropdown-arrow {
+  display: inline-block;
+  @include transition(transform 0.3s ease);
+  font-size: 0.7em;
+  margin-left: 0.5rem;
+}
+
+// Rotate arrow when dropdown is open
+.dropdown-toggle[aria-expanded="true"] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+// Offcanvas styling
+.offcanvas {
+  background-color: $color1 !important;
+}
+
+// Helper classes
+.position-static {
+  position: static !important;
+}
+
+/* Large screens (desktop) */
+@media (min-width: 992px) {
+  .dropdown-menu.mega-menu {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    position: absolute !important;
+    top: 100%;
+    background-color: $color1;
+    @include shadow(box-shadow, 0 6px 12px rgba($color4, 0.175));
+    z-index: 1030;
+    padding: 1rem 0;
+    border-top: 3px solid $color4;
+
+    .container-fluid {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .menu-image {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+
+    .menu-items-container {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .menu-item {
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  .dropdown-area {
+    position: static !important;
+  }
+
+  .nav {
+    position: static !important;
+  }
+
+  // Hide arrow on desktop
+  .dropdown-arrow {
+    display: none !important;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 991px) {
+  .dropdown-menu.mega-menu {
+    width: 100%;
+    position: relative !important;
+    background-color: $color1 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+
+    .row {
+      flex-direction: column;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    .menu-item {
+      width: 100% !important;
+      max-width: 100% !important;
+      padding: 0;
+    }
+  }
+
+  .dropdown-wrapper {
+    width: 100%;
+
+    .dropdown-toggle {
+      width: 100%;
+      text-align: left;
+      @include flexbox($ai: center, $jc: space-between);
+      padding: 1rem !important;
+      
+      // Remove hover effects on mobile
+      &::after {
+        display: none !important;
+      }
+    }
+
+    .dropdown-menu {
+      .dropdown-item {
+        padding: 0.5rem 1rem !important;
+        
+        // Remove hover effects on mobile
+        &::after {
+          display: none !important;
+        }
+      }
+    }
+  }
+
+  .nav-link {
+    padding: 1rem !important;
+    font-weight: 600;
+    color: $color4 !important;
+    
+    // Remove hover effects on mobile
+    &::after {
+      display: none !important;
+    }
+  }
+}

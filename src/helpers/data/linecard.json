@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "image": "abracon.jpg",
+    "name": "Abracon"
+  },
+  {
+    "id": 2,
+    "image": "amphenol.jpg",
+    "name": "Amphenol"
+  },
+  {
+    "id": 3,
+    "image": "analog-devices.jpg",
+    "name": "Analog Devices"
+  },
+  {
+    "id": 4,
+    "image": "assmann.jpg",
+    "name": "Assmann"
+  },
+  {
+    "id": 5,
+    "image": "avago.jpg",
+    "name": "Avago"
+  },
+  {
+    "id": 6,
+    "image": "avx.jpg",
+    "name": "AVX"
+  },
+  {
+    "id": 7,
+    "image": "baurns.jpg",
+    "name": "Baurns"
+  },
+  {
+    "id": 8,
+    "image": "broadcom.jpg",
+    "name": "Broadcom"
+  },
+  {
+    "id": 9,
+    "image": "ck.jpg",
+    "name": "CK"
+  },
+  {
+    "id": 10,
+    "image": "cypress.jpg",
+    "name": "Cypress"
+  },
+  {
+    "id": 11,
+    "image": "decawave.jpg",
+    "name": "Decawave"
+  },
+  {
+    "id": 12,
+    "image": "diodes.jpg",
+    "name": "Diodes"
+  },
+  {
+    "id": 13,
+    "image": "espressif.jpg",
+    "name": "Espressif"
+  },
+  {
+    "id": 14,
+    "image": "everlight.jpg",
+    "name": "Everlight"
+  },
+  {
+    "id": 15,
+    "image": "fairchild.jpg",
+    "name": "Fairchild"
+  },
+  {
+    "id": 16,
+    "image": "infineon.jpg",
+    "name": "Infineon"
+  },
+  {
+    "id": 17,
+    "image": "ixys.jpg",
+    "name": "IXYS"
+  },
+  {
+    "id": 18,
+    "image": "jst.jpg",
+    "name": "JST"
+  },
+  {
+    "id": 19,
+    "image": "kemet.jpg",
+    "name": "Kemet"
+  },
+  {
+    "id": 20,
+    "image": "linear.jpg",
+    "name": "Linear"
+  },
+  {
+    "id": 21,
+    "image": "liteon.jpg",
+    "name": "Liteon"
+  },
+  {
+    "id": 22,
+    "image": "littel-fuse.jpg",
+    "name": "Littelfuse"
+  },
+  {
+    "id": 23,
+    "image": "maxim-integrated.jpg",
+    "name": "Maxim Integrated"
+  },
+  {
+    "id": 24,
+    "image": "microchip.jpg",
+    "name": "Microchip"
+  },
+  {
+    "id": 25,
+    "image": "newhaven-display.jpg",
+    "name": "Newhaven Display"
+  },
+  {
+    "id": 26,
+    "image": "nextperia.jpg",
+    "name": "Nextperia"
+  },
+  {
+    "id": 27,
+    "image": "omron.jpg",
+    "name": "Omron"
+  },
+  {
+    "id": 28,
+    "image": "on.jpg",
+    "name": "ON"
+  },
+  {
+    "id": 29,
+    "image": "panasonic.jpg",
+    "name": "Panasonic"
+  },
+  {
+    "id": 30,
+    "image": "pulse.jpg",
+    "name": "Pulse"
+  },
+  {
+    "id": 31,
+    "image": "raspberry.jpg",
+    "name": "Raspberry"
+  },
+  {
+    "id": 32,
+    "image": "renasas.jpg",
+    "name": "Renasas"
+  },
+  {
+    "id": 33,
+    "image": "samsung.jpg",
+    "name": "Samsung"
+  },
+  {
+    "id": 34,
+    "image": "st-micro-electronic.jpg",
+    "name": "ST Micro Electronic"
+  },
+  {
+    "id": 35,
+    "image": "taiyo-yuden.jpg",
+    "name": "Taiyo"
+  },
+  {
+    "id": 36,
+    "image": "tdk.jpg",
+    "name": "TDK"
+  },
+  {
+    "id": 37,
+    "image": "tdk-epcos.jpg",
+    "name": "TDK EPCOS"
+  },
+  {
+    "id": 38,
+    "image": "te.jpg",
+    "name": "Te"
+  },
+  {
+    "id": 39,
+    "image": "toshiba.jpg",
+    "name": "Toshiba"
+  },
+  {
+    "id": 40,
+    "image": "tsmc.jpg",
+    "name": "TSMC"
+  },
+  {
+    "id": 41,
+    "image": "tyco-electronics.jpg",
+    "name": "Tyco"
+  },
+  {
+    "id": 42,
+    "image": "vishay.jpg",
+    "name": "Vishay"
+  },
+  {
+    "id": 43,
+    "image": "waisin.jpg",
+    "name": "Waisin"
+  },
+  {
+    "id": 44,
+    "image": "ween.jpg",
+    "name": "Ween"
+  },
+  {
+    "id": 45,
+    "image": "yageo.jpg",
+    "name": "Yageo"
+  }
+]

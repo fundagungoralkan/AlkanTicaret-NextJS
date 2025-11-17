@@ -1,0 +1,10 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.section-header {
+	text-align: center;
+	font-weight: 600;
+	letter-spacing: 0.1rem;
+	color: $color4;
+	
+}

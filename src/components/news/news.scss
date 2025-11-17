@@ -1,0 +1,20 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.news-section {
+  @include flexbox(column, center, center);
+  margin-top: -80px;
+  position: relative;
+  z-index: 1;
+}
+
+.news-wrapper {
+  position: relative;
+  @include flexbox(column, space-between, center, $spacing-base);
+  width: 100%;
+  max-width: 1100px;
+
+  @include respond-below(md) {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,17 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.shipment-top{
+  @include flexbox($ai: center, $jc: center, $fd: column);
+  p.shipment-desc {
+    font-size: 1.1rem !important;
+    color: $color4 !important;
+  }
+
+  .shipment-img {
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+}

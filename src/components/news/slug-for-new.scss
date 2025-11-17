@@ -1,0 +1,6 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+p{
+    color: $color4 !important;
+}

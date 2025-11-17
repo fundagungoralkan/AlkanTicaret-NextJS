@@ -1,0 +1,207 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 93vh;
+  overflow: hidden;
+
+  .social-icons-vertical {
+    position: absolute;
+    left: 5%;
+    bottom: 20%;
+    @include transform(translateY(50%));
+    z-index: 3;
+
+    .social-menu {
+      @include flexbox(column, center, center, $spacing-base);
+
+      .social-link {
+        width: 40px;
+        height: 40px;
+        @include flexbox(row, center, center);
+        @include borderRadius(50%);
+        background-color: $color4;
+        backdrop-filter: blur(4px);
+        @include transition(all 0.3s ease);
+
+        svg {
+          font-size: 1.25rem;
+          color: $color1;
+          @include transition(all 0.3s ease);
+        }
+
+        &:hover {
+          background-color: $color1;
+          @include transform(scale(1.1));
+
+          svg {
+            color: $color4;
+          }
+        }
+      }
+    }
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    color:$color4 !important;
+  }
+}
+
+.particle-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.quote-btn {
+
+  margin-top: $spacing-base;
+  background-color: $color4;
+  color: $color1;
+  padding: $spacing-sm $spacing-base;
+  @include borderRadius($border-radius-sm);
+  text-decoration: none;
+  @include transition(all 0.8s ease);
+
+  &:hover {
+    background-color: $color1;
+    outline: $color4 solid 2px;
+    color: $color4;
+  }
+}
+
+.game-slider {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+
+  .slide-content {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.25rem;
+      margin-top: $spacing-base;
+    }
+
+    .slider-image {
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+    }
+
+    .text-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      @include transform(translate(-50%, -50%));
+      text-align: center;
+      color: $color4;
+      z-index: 4;
+      padding: $spacing-xl $spacing-xl * 1.67;
+      background-color: rgba($color1, 0.027);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid rgba($color1, 0.4);
+      border-left: 1px solid rgba($color1, 0.3);
+      @include borderRadius($border-radius);
+      @include shadow(box, 3px 3px rgba($color4, 0.089));
+    }
+  }
+}
+
+@include respond-below(lg) {
+  .banner-container {
+    .social-icons-vertical {
+      left: 7%;
+      bottom: 25%;
+    }
+  }
+}
+
+@include respond-below(md) {
+  .banner-container {
+    .social-icons-vertical {
+      left: 50%;
+      bottom: 10%;
+      transform: translateX(-50%);
+
+      .social-menu {
+        @include flexbox($fd: row, $ai: center, $gap: 0.5rem);
+      }
+    }
+    .game-slider {
+      .slide-content {
+        h2 {
+          font-size: 2rem;
+          margin-bottom: 10px;
+        }
+  
+        p {
+          font-size: 1rem;
+          margin-top: 10px;
+        }
+  
+        .text-overlay {
+          padding: 15px 20px;
+          width: 85%;
+          max-width: 350px;
+          background-color: rgba($color1, 0.05); // biraz daha açık
+          border-top: 1px solid rgba($color1, 0.3);
+          border-left: 1px solid rgba($color1, 0.2);
+          backdrop-filter: blur(6px);
+          box-shadow: 2px 2px rgba($color4, 0.07);
+          @include borderRadius(6px);
+        }
+      }
+    }
+  }
+}
+
+@include respond-below(sm) {
+  .banner-container {
+    .social-icons-vertical {
+      left: 50%;
+      bottom: 12%;
+      transform: translateX(-50%);
+
+      .social-menu {
+        @include flexbox($fd: row, $ai: center, $gap: 0.5rem);
+      }
+     
+    }
+    .swiper-button-prev, .swiper-button-next {
+      display: none;
+      color:$color4 !important;
+    }
+  }
+
+  .game-slider {
+    .slide-content {
+      h2 {
+        font-size: 2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .text-overlay {
+        padding: $spacing-base $spacing-xl;
+        width: 90%;
+      }
+    }
+  }
+}

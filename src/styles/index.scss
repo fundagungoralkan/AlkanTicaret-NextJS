@@ -1,0 +1,46 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+@use "sass:color"; // color modülünü içe aktar
+@use "bootstrap/scss/bootstrap" as *; // Bootstrap'ı doğru yoldan kullan
+
+@import "flag-icons/css/flag-icons.min.css";
+@import "primereact/resources/themes/lara-light-cyan/theme.css";
+@import"keen-slider/keen-slider.min.css";
+
+/************ Default Css ************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px;
+}
+
+body {
+  font-weight: 400;
+  overflow-x: hidden;
+  position: relative;
+  background-color: $color1 !important;
+  font-family: $font-primary !important;
+}
+
+h1,
+h2 {
+  color: $color4;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+}
+
+a {
+  text-decoration: none;
+}

@@ -1,0 +1,51 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.contact-form {
+  .form-control {
+    border: none;
+    border-bottom: 1px solid $color4;
+    @include borderRadius(0);
+    background: transparent;
+    outline: none;
+
+    &:focus {
+      @include shadow(box, 0 0 0 0.1rem $color1-op-70);
+      border: none;
+      outline: none;
+    }
+  }
+
+  .input-group-text {
+    border: none;
+    background: transparent;
+    color: $color4-op-70;
+    outline: none;
+  }
+
+  .special-button {
+    background-color: $color4;
+    color: $color1;
+    border: none;
+    @include borderRadius($border-radius);
+    padding: $spacing-base $spacing-xl;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    @include transition(all 0.5s ease-in-out);
+
+    &:hover {
+      background-color: $color1;
+      color: $color4;
+      outline: 3px solid $color4;
+    }
+
+    &:active {
+      background-color: $color1;
+      color: $color4;
+    }
+  }
+  .feedback-input{
+    margin-left: 2.5rem;
+  }
+}

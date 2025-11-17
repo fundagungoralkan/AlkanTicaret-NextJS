@@ -1,0 +1,209 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.slider-container {
+  padding: 20px;
+
+  .slider-header {
+    @include flexbox($ai: center, $jc: end);
+    padding-bottom: 1rem;
+
+    .slider-buttons {
+      @include flexbox($ai: center, $jc: space-between, $gap: 1rem);
+
+      button {
+        width: 45px;
+        height: 45px;
+        @include flexbox($jc: center, $ai: center);
+        @include borderRadius(20%);
+        background-color: $color4;
+        border: 2px solid $color2;
+        color: $color1;
+        font-size: 1.4rem;
+        cursor: pointer;
+        @include transition(all 0.8s ease);
+        padding: 0;
+        z-index: 10;
+        flex-shrink: 0;
+
+        svg {
+          margin: 0;
+          padding: 0;
+        }
+        &:hover {
+          background-color: $color1;
+          color: $color4;
+          outline: $color4 solid 2px;
+          transform: scale(1.05);
+        }
+
+
+        @media (max-width: 768px) {
+          width: 38px;
+          height: 38px;
+          font-size: 1.2rem;
+        }
+      }
+    }
+  }
+}
+
+.slider {
+  display: flex !important;
+}
+
+.slick-slider {
+  display: flex !important;
+  justify-content: center;
+
+  .slick-list {
+    .slick-track {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 0.3rem;
+    }
+  }
+}
+
+div.slider-card {
+  max-width: 450px;
+  min-height: 350px;
+  height: auto;
+  @include transition(transform 0.8s ease-in-out);
+  padding: 16px;
+  box-shadow: 0 4px 6px $color7;
+  scroll-snap-align: start;
+  border: none;
+  overflow: hidden;
+ 
+
+  &.card {
+    @include borderRadius(10px);
+  }
+
+  .card-body {
+    @include borderRadius(5px 5px 0 0);
+    z-index: 5;
+  }
+
+  .card-content {
+    img {
+      @include flexbox($ai: center, $jc: center);
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      object-position: center;
+      overflow: hidden;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+  }
+
+  .card-footer {
+    z-index: 5;
+    background: none !important;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: $color4;
+      text-align: center;
+      margin: 0;
+      text-transform: capitalize;
+      white-space: normal;
+      word-wrap: break-word;
+      overflow: visible;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+  }
+
+  @media (max-width: 1600px) {
+    max-width: 450px;
+  }
+
+  @media (max-width: 1400px) {
+    max-width: 290px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 225px;
+    
+    .card-footer {
+      .card-title {
+        -webkit-line-clamp: 3;
+        font-size: 0.9rem;
+      }
+    }
+  }
+
+  @media (max-width: 561px) {   
+    max-width: 90% !important;
+    margin: 0 auto;
+  }
+}
+
+// Animasyon için özel kart
+.special-card {
+  position: relative;
+  background: $color5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  @include borderRadius(10px);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+  &:hover {
+   
+    @include shadow(box-shadow, 0 8px 16px $color7);
+    z-index: 10;
+
+}
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 200%;
+    background-image: linear-gradient(180deg, $color6, $color4);
+    animation: rotBGimg 5s linear infinite;
+    transition: all 0.7s linear;
+    z-index: 0;
+    -webkit-animation: rotBGimg 5s linear infinite;
+    -webkit-transition: all 0.7s linear;
+    -moz-transition: all 0.7s linear;
+    -ms-transition: all 0.7s linear;
+    -o-transition: all 0.7s linear;
+}
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    background-color: $color5;
+    @include borderRadius(10px);
+    z-index: 1;
+  }
+
+  .card-body,
+  .card-footer {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+@keyframes rotBGimg {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

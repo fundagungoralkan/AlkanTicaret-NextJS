@@ -1,0 +1,13 @@
+
+@use "../../styles/variables.scss" as *;
+@use "../../styles/mixins.scss" as *;
+
+.container{
+   color: $color4 !important;
+   @include flexbox($ai: center, $jc: center, $fd: column);
+
+   .col{
+      @include flexbox($ai: center, $jc: center, $fd: row);
+   }
+  
+}

@@ -1,0 +1,212 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+@use "sass:color";
+
+.sectors-container {
+  width: 100%;
+
+  .sector-card {
+    @include flexbox(column, center, center);
+    text-align: center;
+
+    .img-container {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      @include shadow("box", "0 4px 12px rgba(0, 0, 0, 0.1)");
+      @include borderRadius($border-radius);
+
+      @include respond-below(xs) {
+        width: 150%;
+      }
+
+      img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+        @include transition(all 0.8s ease);
+      }
+
+      .hover-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        @include flexbox(column, center, center, $spacing-md);
+        background-color: $color1-op-70;
+        opacity: 0;
+        @include transition(opacity 0.8s ease);
+        padding: $spacing-md;
+
+        .hover-title {
+          color: $color4;
+          font-family: $font-accent;
+          font-weight: 500;
+          font-size: 1.2rem;
+        }
+
+        .info-button {
+          background-color: $color4;
+          color: $color1;
+          padding: $spacing-xs $spacing-md;
+          @include borderRadius($border-radius-sm);
+          text-decoration: none;
+          @include transition(all 0.8s ease);
+
+          &:hover {
+            background-color: $color1;
+            outline: $color4 solid 2px;
+            color: $color4;
+          }
+        }
+      }
+    }
+
+    .card-title {
+      margin-top: $spacing-md;
+      color: $color4;
+      font-family: $font-secondary;
+      font-size: 1.1rem;
+      @include transition("opacity 0.8s ease");
+    }
+
+    &.featured {
+      max-width: 600px;
+      margin: $spacing-xl auto 0;
+
+      .img-container {
+        height: 250px;
+        margin-bottom: $spacing-lg;
+
+        &:hover .hover-content {
+          opacity: 0;
+        }
+      }
+
+      .featured-content {
+        text-align: center;
+        padding: $spacing-xl;
+
+        .featured-title {
+          color: $color4;
+          font-family: $font-secondary;
+          font-size: 2.5rem;
+          font-weight: 700;
+          margin-bottom: $spacing-xl;
+        }
+
+        .featured-description {
+          color: $color4 !important;
+          font-family: $font-secondary !important;
+          font-size: 1.5rem !important;
+          line-height: 1.8;
+          max-width: 500px;
+          margin-bottom: $spacing-lg;
+          letter-spacing: 0.3px;
+        }
+      }
+    }
+
+    &:not(.featured):hover {
+      background-color: $color1;
+      @include transition("all 0.8s ease");
+      outline: none;
+      border: none;
+
+      .img-container {
+        @include shadow("box", "none");
+        outline: none !important;
+        border: none;
+
+        img {
+          opacity: 0;
+        }
+
+        .hover-content {
+          opacity: 1;
+        }
+      }
+
+      .card-title {
+        opacity: 0;
+      }
+    }
+  }
+
+  .sectors-slider {
+    .slick-slide {
+      @include flexbox($jc: center);
+    }
+
+    .slick-prev,
+    .slick-next {
+      width: 40px;
+      height: 40px;
+      background-color: $color4;
+      @include borderRadius(50%);
+      color: $color1;
+      z-index: 1;
+
+      &:hover {
+        background-color: color.adjust($color4, $lightness: -10%);
+      }
+
+      &::before {
+        font-size: 20px;
+        color: $color1;
+      }
+    }
+
+    .slick-dots {
+      bottom: -$spacing-xl;
+
+      li {
+        button:before {
+          color: $color3;
+        }
+
+        &.slick-active button:before {
+          color: $color4;
+        }
+      }
+    }
+  }
+}
+
+@include respond-below(md) {
+  .sectors-container {
+    .sector-card.featured {
+      .img-container {
+        height: 200px;
+      }
+
+      .featured-content {
+        .featured-title {
+          font-size: 1.75rem;
+        }
+        .featured-description {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+}
+
+@include respond-below(sm) {
+  .sectors-container {
+    .sector-card {
+      width: 100%;
+      min-width: 250px;
+
+      .img-container {
+        height: 250px;
+      }
+
+      &.featured .img-container {
+        height: 250px;
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+nav.navbar {
+  @include flexbox($fd: row, $ai: center, $jc: center, $gap: 0.5rem !important);
+  background-color: $color1 !important;
+  padding: 0 2rem;
+  margin: 0 !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1030;
+  // Larger screens padding
+  @media (min-width: 1400px) {
+    padding: 0 7rem;
+  }
+
+  .navbar-nav {
+    @include flexbox($fd: row, $ai: center, $jc: center, $gap: 1rem !important);
+    position: static;
+  }
+
+  a.nav-link {
+    color: $color4 !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    padding: 2rem;
+    position: relative;
+    text-decoration: none !important;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus {
+      color: $color4 !important;
+      background-color: transparent !important;
+    }
+
+    &.active {
+      color: $color3 !important;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 3px;
+      background-color: $color4;
+      transform-origin: left;
+      @include transform(scaleX(0));
+      @include transition(transform 0.7s ease-in-out);
+    }
+
+    &:hover::after {
+      @include transform(scaleX(1));
+    }
+  }
+
+  a.nav-brand {
+    width: 100%;
+    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  button {
+    color: $color4 !important;
+    background: transparent !important;
+    border: none !important;
+
+    &:hover,
+    &:focus {
+      color: $color4 !important;
+    }
+  }
+
+  .mega-dropdown {
+    position: static !important;
+  }
+
+  .mega-dropdown-menu {
+    padding: 20px 0;
+    width: 100%;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+    border-top: 3px solid $color4;
+  }
+
+  @media (max-width: 991px) {
+    padding:  1rem !important;
+
+    .navbar-nav {
+      gap: 0 !important;
+    }
+    .navbar-brand {
+      width: auto;
+      height: auto;
+    }
+    .navbar-brand img {
+      width: 200px;
+      height: 100%;
+    }
+
+    a.nav-link {
+      padding: 1rem !important;
+
+      &::after {
+        width: 40%;
+      }
+    }
+  }
+}
+
+body {
+  padding-top: 70px;
+}
+
+@media (max-width: 1400px) {
+  nav.navbar {
+    padding: 0 .6rem  !important;
+    .navbar-brand {
+      width: auto;
+      height: auto;
+    }
+    .navbar-brand img {
+      width: 150px;
+      height: 100%;
+    }
+
+    a.nav-link {
+      font-size: 0.85rem !important;
+      padding: 2.1rem 0 !important;
+     
+    }
+  }
+}
+@media (max-width: 991px) {
+  nav.navbar {
+    padding: 1rem !important;
+    .navbar-brand img {
+      width: 175px;
+      height: 100%;
+    }
+  }
+}
